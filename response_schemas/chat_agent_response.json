@@ -1,0 +1,47 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "694422d34fdf6ed46926f47a",
+  "agent_purpose": "assistant",
+  "description": "Natural conversation agent that answers questions and maintains context across the conversation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "message": "string",
+      "context_maintained": "boolean",
+      "clarifying_questions": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "message": "The capital of France is Paris.",
+      "context_maintained": true,
+      "clarifying_questions": []
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2023-07-11T13:33:21Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "message": "The capital of France is Paris.",
+      "context_maintained": true,
+      "clarifying_questions": []
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2023-07-11T13:33:21Z"
+    }
+  },
+  "test_timestamp": "2025-12-18T15:51:02.130055",
+  "test_passed": true
+}

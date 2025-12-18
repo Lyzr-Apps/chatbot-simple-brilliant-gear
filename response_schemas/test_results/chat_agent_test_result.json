@@ -1,0 +1,22 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "694422d34fdf6ed46926f47a",
+  "test_message": "What is the capital of France?",
+  "expected_purpose": "conversational chatbot that engages in natural conversations and maintains context",
+  "timestamp": "2025-12-18T15:51:02.129318",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message": "The capital of France is Paris.",
+      "context_maintained": true,
+      "clarifying_questions": []
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2023-07-11T13:33:21Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"The capital of France is Paris.\",\n    \"context_maintained\": true,\n    \"clarifying_questions\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Chat Agent\",\n    \"timestamp\": \"2023-07-11T13:33:21Z\"\n  }\n}"
+}
